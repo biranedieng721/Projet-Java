@@ -1,0 +1,8 @@
+*.class
+target/
+bin/
+
+# Eclipse
+.settings/
+.classpath
+.project
